@@ -10,27 +10,6 @@
       <!--
         Linking latex css style sheet.
       -->
-    <link rel="stylesheet" href="latex.css">
-
-      <!--
-        Boiler Plate for MathJax
-      -->
-      <script type="text/x-mathjax-config">
-      MathJax.Hub.Config({
-        jax: ["input/TeX", "output/HTML-CSS"],
-        extensions: ["tex2jax.js"],
-        "HTML-CSS": { preferredFont: "TeX", availableFonts: ["STIX","TeX"] },
-        tex2jax: { inlineMath: [ ["$", "$"], ["\\(","\\)"] ], displayMath: [ ["$$","$$"], ["\\[", "\\]"] ], processEscapes: true, ignoreClass: "tex2jax_ignore|dno" },
-        TeX: { noUndefined: { attributes: { mathcolor: "red", mathbackground: "#FFEEEE", mathsize: "90%" } } },
-        messageStyle: "none"
-      });
-      </script>    
-      <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
-  </head></title>
-
-      <!--
-        Linking latex css style sheet.
-      -->
     <link rel="stylesheet" href="https://latex.vercel.app/style.css">
 
       <!--
@@ -92,14 +71,41 @@
 
 <h3>Hyperlinked Contents</h3>
           <p class="toc"><ul id="home_page_list" class="first_order_list">
-            <li><a class="cleanlink"href="#MinecraftServer"style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Minecraft Server</span></a></li>
-            <li><a class="cleanlink"href="#NASStorage"style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Self-Hosted Network Attached Storage</span></a></li>
-            <li><a class="cleanlink"href="#NotesApp"style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Notes App</span></a></li>
+            <li><a class="cleanlink" href="#ConversationalAI" style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Conversational AI Language Partner</span></a></li>
+            <li><a class="cleanlink" href="#AnkiResolver" style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Anki Dependency Resolver & TTS Pipeline</span></a></li>
+            <li><a class="cleanlink" href="#SongSplicer" style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Audio-to-Anki Audio Splicer</span></a></li>
+            <li><a class="cleanlink" href="#MinecraftServer" style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Minecraft Server</span></a></li>
+            <li><a class="cleanlink" href="#NASStorage" style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Self-Hosted Network Attached Storage</span></a></li>
+            <li><a class="cleanlink" href="#NotesApp" style="font-size: medium;"><span style="color: rgb(0, 0, 0);">Custom Notes App</span></a></li>
           </ul>
           </p>
 
+<h3>Conversational AI Language Partner</h3>       
+        <p id="ConversationalAI"></p>
+<p>
+  During the GreatUniHack2026, I co-developed an offline conversational AI language partner with Dylan Luke Viner. This application provides a localized conversational environment to help language students practice speaking. Running entirely offline on consumer hardware, the system utilises 2 LLMs that we confined to a 4GB deployment build.
+  <br>
+  <br>I have uploaded this to a public repository on Github: <br> <a href="https://github.com/sqrtZak/LanguageDictatorApp_GreatUniHack2026">Repository Link</a>
+</p>
 
-<h3>Minecraft Server</h3>      
+<h3>Anki Dependency Resolver & TTS Pipeline</h3>       
+        <p id="AnkiResolver"></p>
+<p>
+  I built a two-part Python pipeline to introduce a dependency-resolver to Anki flashcards. First, the TTS Flashcard Generator ingests specific AI-generated JSON files and compiles them into audio-backed .apkg files. The second component is the Dependency Resolver, a custom Anki Add-on that monitors the user's review history and algorithmically gates sentence-level flashcards until all prerequisite root vocabulary has been mastered.
+  <br>
+  <br>I have uploaded these to Anki Add-on repository and Github: <br> <a href="https://ankiweb.net/shared/info/561009161
+">Dependency Resolver (Anki)</a> | <a href="https://github.com/sqrtZak/VocabularySentenceDependencyResolver">Dependency Resolver (Github)</a> | <a href="https://github.com/sqrtZak/RuAnkiTTS">TTS Flashcard Generator</a>
+</p>
+
+<h3>Audio-to-Anki Song Splicer</h3>       
+        <p id="SongSplicer"></p>
+<p>
+  I developed an automated Python utility that ingests full-length audio tracks, and slices the lyrical timestamps, and automatically packages these snippets into highly targeted Anki flashcards.
+  <br>
+  <br>I have uploaded this to a public repository on Github: <br> <a href="https://github.com/sqrtZak/LanguageLearningApp">Audio Splicer Repository</a>
+</p>
+
+<h3>Minecraft Server</h3>       
 <p id="MinecraftServer"></p>
 <p>
   I created a self-hosted Minecraft server running in a Docker container on a 16GB Raspberry Pi 5, using Raspberry Pi OS Lite. I selected this hardware for its low idle power consumption, high uptime, and excellent performance. The server runs Geyser-MC, enabling cross-compatibility between Java and Bedrock clients. To secure the server, I implemented Cloudflare for DDoS protection and DNS management, along with TCP-Shield and PlayIt.gg tunneling. This setup provides strong security without exposing ports (19131 UDP and 25565 TCP).
@@ -109,8 +115,7 @@
   <br>Server management: Docker containerization, log monitoring, systemd services.
 </p>
 
-
-<h3>Self-Hosted Network Attached Storage</h3>      
+<h3>Self-Hosted Network Attached Storage</h3>       
         <p id="NASStorage"></p>
 <p>
   I built a Network Attached Storage (NAS) system on a Raspberry Pi 5, controlled via API calls secured with Cloudflare Zero Trust, including multi-factor authentication and DDoS protection. The system runs incremental backup software to efficiently manage data and ensure redundancy.
@@ -121,10 +126,9 @@
   <br>Software Development <i>(front-end)</i>: Python, Qt.
 </p>
 
-<h3>Custom Notes App</h3>      
+<h3>Custom Notes App</h3>       
         <p id="NotesApp"></p>
 <p>
-
   I have programmed a notes app using Gemini 3 Pro. After a few fixes to the code, I created a PyQt5 Python program that uses a bitmap canvas to help me write notes. I made this app for Linux, since there was no reliable ultra-lightweight alternative. This app has essential features: PDF import and export, undo, and screen-snipping features, and it is less than 850 lines of Python. I think apps like this are essential for modern operating systems, which often have lots of dependencies, poor performance, and poor efficiency and lots of bugs and crashes.
   <br>
   <br>I have uploaded this to a public repository on Github: <br> <a href="https://github.com/sqrtZak/NotesApp">https://github.com/sqrtZak/NotesApp </a>
@@ -157,3 +161,4 @@
             </script>
     </div>
 </body>
+</html>
