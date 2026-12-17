@@ -59,30 +59,6 @@
         Body
       -->
 
-    <style>
-  .flowchart-container {
-    width: 100vw;
-    max-width: 1200px;;
-    margin: 0 auto;
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
-    margin: 3rem 0; 
-    padding: 0 2rem;
-    box-sizing: border-box;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .flowchart-container svg {
-    width: 100%;
-    min-width: 1100px; 
-    max-width: 1200px; 
-    
-    display: block;
-    margin: 0 auto;
-  }
-
   .box {
     width: 100%;
     height: 100%;
@@ -111,122 +87,106 @@
   .cleanlink:hover {
     text-decoration: underline;
   }
-
-  .flowchart-line {
-    stroke: var(--body-color); /* Changes to white in dark mode, black in light mode */
-    stroke-width: 2;
-    stroke-dasharray: 8,8;
-  }
+ 
 </style>
 
-<h3 style="text-align: center;">Hyperlinked Diagram</h3>
+<h3 style="text-align: center;">Hyperlinked Table</h3>
 
-<div class="flowchart-container">
-<svg viewBox="0 0 1200 1100" width="100%" height="auto">
-  
-  <line x1="250" y1="100" x2="350" y2="100" class="flowchart-line" />
-  
-  <line x1="550" y1="100" x2="650" y2="175" class="flowchart-line" />
-  
-  <line x1="550" y1="250" x2="650" y2="175" class="flowchart-line" />
+<div class="courses-table" style="overflow-x: auto;">
+<table>
+  <caption>My courses, and the earlier courses each one builds on.</caption>
+  <thead>
+    <tr>
+      <th scope="col">Year</th>
+      <th scope="col">Course</th>
+      <th scope="col">Code</th>
+      <th scope="col">Builds on</th>
+    </tr>
+  </thead>
 
-  <line x1="550" y1="250" x2="600" y2="250" class="flowchart-line" />
-  <line x1="600" y1="250" x2="600" y2="725" class="flowchart-line" />
-  <line x1="600" y1="725" x2="650" y2="725" class="flowchart-line" />
-  
-  <line x1="850" y1="175" x2="950" y2="290" class="flowchart-line" />
+  <tbody>
+    <tr>
+      <th scope="row" rowspan="7">1</th>
+      <td><a href="#MathematicalFoundationsandAnalysisMATH11121">Mathematical Foundations and Analysis</a></td>
+      <td>MATH11121</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td><a href="#RealAnalysisMATH11112">Real Analysis</a></td>
+      <td>MATH11112</td>
+      <td>Mathematical Foundations and Analysis</td>
+    </tr>
+    <tr>
+      <td><a href="#Probability1MATH11711">Probability 1</a></td>
+      <td>MATH11711</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td><a href="#Statistics1MATH11712">Statistics 1</a></td>
+      <td>MATH11712</td>
+      <td>Probability 1</td>
+    </tr>
+    <tr>
+      <td><a href="#IntroductiontoVectorCalculusMATH11411">Introduction to Vector Calculus</a></td>
+      <td>MATH11411</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td><a href="#OrdinaryDifferentialEquationsMATH11422">Ordinary Differential Equations</a></td>
+      <td>MATH11422</td>
+      <td>Vector Calculus</td>
+    </tr>
+    <tr>
+      <td><a href="#LinearAlgebraMATH11022">Linear Algebra</a></td>
+      <td>MATH11022</td>
+      <td>&mdash;</td>
+    </tr>
+  </tbody>
 
-  <line x1="250" y1="400" x2="350" y2="400" class="flowchart-line" />
-
-  <line x1="550" y1="400" x2="950" y2="290" class="flowchart-line" />
-
-  <line x1="550" y1="400" x2="850" y2="400" class="flowchart-line" />
-  <line x1="850" y1="400" x2="950" y2="500" class="flowchart-line" />
-
-  <line x1="550" y1="400" x2="650" y2="500" class="flowchart-line" />
-
-
-  <line x1="250" y1="800" x2="350" y2="650" class="flowchart-line" />
-  
-  <line x1="250" y1="800" x2="650" y2="950" class="flowchart-line" />
-
-  <line x1="550" y1="650" x2="650" y2="725" class="flowchart-line"  />
-
-  <line x1="550" y1="650" x2="600" y2="800" class="flowchart-line" />
-  <line x1="600" y1="800" x2="950" y2="800" class="flowchart-line" />
-
-  <line x1="850" y1="725" x2="950" y2="800" class="flowchart-line" />
-
-  <line x1="850" y1="950" x2="950" y2="800" class="flowchart-line" />
-
-  <line x1="850" y1="950" x2="950" y2="950" class="flowchart-line" />
-
-<line x1="850" y1="500" x2="950" y2="500" class="flowchart-line" />
-
-  <foreignObject x="50" y="50" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#MathematicalFoundationsandAnalysisMATH11121">Mathematical Foundations <br> & Analysis</a></div>
-  </foreignObject>
-
-  <foreignObject x="50" y="350" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#IntroductiontoVectorCalculusMATH11411">Vector Calculus</a></div>
-  </foreignObject>
-
-  <foreignObject x="50" y="750" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#Probability1MATH11711">Probability 1</a></div>
-  </foreignObject>
-
-
-  <foreignObject x="350" y="50" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#RealAnalysisMATH11112">Real Analysis</a></div>
-  </foreignObject>
-
-  <foreignObject x="350" y="200" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#LinearAlgebraMATH11022">Linear Algebra</a></div>
-  </foreignObject>
-
-  <foreignObject x="350" y="350" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#OrdinaryDifferentialEquationsMATH11422">Ordinary Differential<br>Equations (ODE)</a></div>
-  </foreignObject>
-
-  <foreignObject x="350" y="600" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#Statistics1MATH11712">Statistics 1</a></div>
-  </foreignObject>
-
-
-  <foreignObject x="650" y="125" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#NumericalAnalysisMATH24411">Numerical Analysis</a></div>
-  </foreignObject>
-
-  <foreignObject x="650" y="450" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#PrinciplesOfMathematicalModelingMATH20521">Mathematical Modeling</a></div>
-  </foreignObject>
-
-  <foreignObject x="650" y="675" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#LinearRegressionModelsMATH27711">Linear Regression<br>Models </a></div>
-  </foreignObject>
-
-  <foreignObject x="650" y="900" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#Probability2MATH2770">Probability 2</a></div>
-  </foreignObject>
-
-
-  <foreignObject x="950" y="240" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#PartialDifferentialEquationsMATH24420">Partial Differential<br>Equations</a></div>
-  </foreignObject>
-
-  <foreignObject x="950" y="450" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#FluidMechanicsMATH24412">Fluid Mechanics</a></div>
-  </foreignObject>
-
-  <foreignObject x="950" y="750" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#Statistics2MATH27720">Statistics 2</a></div>
-  </foreignObject>
-
-  <foreignObject x="950" y="900" width="200" height="100">
-    <div class="box"><a class="cleanlink" href="#StochasticProcessesMATH27712">Stochastic Processes</a></div>
-  </foreignObject>
-
-</svg>
+  <tbody>
+    <tr>
+      <th scope="row" rowspan="8">2</th>
+      <td><a href="#NumericalAnalysisMATH24411">Numerical Analysis</a></td>
+      <td>MATH24411</td>
+      <td>Real Analysis, Linear Algebra</td>
+    </tr>
+    <tr>
+      <td><a href="#FluidMechanicsMATH24412">Fluid Mechanics</a></td>
+      <td>MATH24412</td>
+      <td>ODEs, Mathematical Modelling</td>
+    </tr>
+    <tr>
+      <td><a href="#PrinciplesOfMathematicalModelingMATH20521">Principles of Mathematical Modelling</a></td>
+      <td>MATH20521</td>
+      <td>ODEs</td>
+    </tr>
+    <tr>
+      <td><a href="#PartialDifferentialEquationsMATH24420">Partial Differential Equations</a></td>
+      <td>MATH24420</td>
+      <td>ODEs, Numerical Analysis</td>
+    </tr>
+    <tr>
+      <td><a href="#LinearRegressionModelsMATH27711">Linear Regression Models</a></td>
+      <td>MATH27711</td>
+      <td>Linear Algebra, Statistics 1</td>
+    </tr>
+    <tr>
+      <td><a href="#Probability2MATH2770">Probability 2</a></td>
+      <td>MATH27720</td>
+      <td>Probability 1</td>
+    </tr>
+    <tr>
+      <td><a href="#Statistics2MATH27720">Statistics 2</a></td>
+      <td>MATH27720</td>
+      <td>Statistics 1, Linear Regression, Probability 2</td>
+    </tr>
+    <tr>
+      <td><a href="#StochasticProcessesMATH27712">Stochastic Processes</a></td>
+      <td>MATH27712</td>
+      <td>Probability 2</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 
 <h3>Hyperlinked Contents</h3>
